@@ -1,0 +1,66 @@
+#loginform {
+    border: 1px dashed;
+    width: 400px;
+    height: 500px;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 50px ;
+    color: white;
+    
+}
+
+#username{
+    font-size: 30px;
+    position: absolute;
+    left: 90px;
+    
+}
+
+#userinput{
+    font-size: 15px;
+    border-radius: 15px;
+    padding: 0 10px 10px 10px;
+    width: fit-content;
+    -webkit-text-fill-color: black; 
+}
+
+#password{
+    font-size: 30px;
+    position: absolute;
+    left: 90px ;
+    
+}
+
+#passwordinput{
+    font-size: 15px;
+    border-radius: 15px;
+    padding: 0 10px 10px 10px;
+    width: fit-content;
+    -webkit-text-fill-color: black;
+}
+
+#mysubmit{
+    font-size: 16px;
+    border-radius: 15px;
+    background-color: grey;
+    color: white;
+    padding: 4px 16px;
+    border: none;
+}
+
+div{
+    background: transparent;
+    backdrop-filter: blur(20px);
+
+}
+
+body{
+    background: url(sololeveling.jpg.jpg);
+    background-size:cover ;
+    background-position: fixed;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
